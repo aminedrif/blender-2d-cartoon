@@ -56,8 +56,6 @@ This skill uses the open [Agent Skills](https://agentskills.io) format, so it is
 
 If your Antigravity CLI does not find it there, use `.gemini/config/skills/` in your user folder.
 
-The tool must be able to run programs on your computer, because it starts Blender. A chat website alone cannot do that. Antigravity was tested and finds the skill. Full videos were made with Claude only, so results with other models can be different.
-
 ## Use it
 
 Just ask, in your own words:
