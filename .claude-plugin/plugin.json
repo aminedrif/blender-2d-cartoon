@@ -1,0 +1,10 @@
+{
+  "name": "blender-2d-cartoon",
+  "version": "1.0.0",
+  "description": "Claude draws and animates 2D cartoon characters inside 3D Blender sets, in the style of viral vertical story shorts. No reference video needed.",
+  "author": { "name": "aminedrif", "url": "https://github.com/aminedrif" },
+  "homepage": "https://github.com/aminedrif/blender-2d-cartoon",
+  "repository": "https://github.com/aminedrif/blender-2d-cartoon",
+  "license": "MIT",
+  "keywords": ["blender", "animation", "cartoon", "2d", "shorts", "skill"]
+}

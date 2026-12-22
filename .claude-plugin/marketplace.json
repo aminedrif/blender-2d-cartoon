@@ -1,0 +1,12 @@
+{
+  "name": "aminedrif",
+  "description": "Skills by aminedrif",
+  "owner": { "name": "aminedrif" },
+  "plugins": [
+    {
+      "name": "blender-2d-cartoon",
+      "source": "./",
+      "description": "Claude draws and animates 2D cartoon characters inside 3D Blender sets. No reference video needed."
+    }
+  ]
+}
