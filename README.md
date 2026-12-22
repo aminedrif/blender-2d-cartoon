@@ -43,6 +43,21 @@ Or download [blender-2d-cartoon.skill](https://github.com/aminedrif/blender-2d-c
 
 If the `skills` folder does not exist there, create it. The result must be `.claude/skills/blender-2d-cartoon/SKILL.md`. Then start a new Claude session.
 
+## Install in other AI tools
+
+This skill uses the open [Agent Skills](https://agentskills.io) format, so it is not only for Claude. **Codex (GPT), Gemini CLI, Google Antigravity, Cursor and GitHub Copilot** all read the same folder, `.agents/skills`:
+
+1. On this page, click **Code**, then **Download ZIP**, and unzip it.
+2. Open the folder `skills`. Copy the folder `blender-2d-cartoon` that is inside it.
+3. Paste it here, and create the folders if they do not exist:
+   - Windows: `C:\Users\YOUR NAME\.agents\skills\`
+   - Mac and Linux: `~/.agents/skills/`
+4. Start a new session.
+
+If your Antigravity CLI does not find it there, use `.gemini/config/skills/` in your user folder.
+
+The tool must be able to run programs on your computer, because it starts Blender. A chat website alone cannot do that. Antigravity was tested and finds the skill. Full videos were made with Claude only, so results with other models can be different.
+
 ## Use it
 
 Just ask, in your own words:
